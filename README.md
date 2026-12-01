@@ -1,3 +1,16 @@
+# Story
+
+I want to develop an app where users can extract the macro (nutritions from their meals) to control the calories and water intake. 
+
+Apps have 3 modules: 
+
+- Daily Water Intake
+- Workout Plans
+- Calories Intake and Macro Calculating
+- User Profile to set target to lose weight and keep tracking.
+
+
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
