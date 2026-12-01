@@ -2,7 +2,7 @@
 
 I want to develop an app where users can extract the macro (nutritions from their meals) to control the calories and water intake. 
 
-Apps have 3 modules: 
+Apps have 4 modules: 
 
 - Daily Water Intake
 - Workout Plans
